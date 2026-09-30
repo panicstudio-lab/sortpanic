@@ -1,14 +1,14 @@
 {
-  "month": "2026-09",
-  "challenge_name": "Back to School",
-  "description": "Sharpen your focus. Precision pays off.",
-  "target_score": 120,
-  "swap_controls": false,
-  "color_change_chance": 0.15,
-  "narrow_zones": true,
-  "ball_size": 70,
-  "ball_speed_multiplier": 1.2,
+  "month": "2026-10",
+  "challenge_name": "Halloween Havoc",
+  "description": "Things shift when you least expect them",
+  "target_score": 115,
+  "swap_controls": true,
+  "color_change_chance": 0.35,
+  "narrow_zones": false,
+  "ball_size": 75,
+  "ball_speed_multiplier": 1.25,
   "grace_ball_multiplier": 0.75,
-  "color_change_pause_ms": 85,
-  "theme_color": ""
+  "color_change_pause_ms": 80,
+  "theme_color": "linear-gradient(135deg, #FF7518, #8B008B, #1a1a1a)"
 }

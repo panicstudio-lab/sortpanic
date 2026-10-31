@@ -1,14 +1,14 @@
 {
-  "month": "2026-10",
-  "challenge_name": "Halloween Havoc",
-  "description": "Things shift when you least expect them",
-  "target_score": 115,
+  "month": "2026-11",
+  "challenge_name": "Thanksgiving Feast",
+  "description": "A full plate of mechanics. Pace yourself.",
+  "target_score": 130,
   "swap_controls": true,
-  "color_change_chance": 0.35,
-  "narrow_zones": false,
-  "ball_size": 75,
+  "color_change_chance": 0.3,
+  "narrow_zones": true,
+  "ball_size": 70,
   "ball_speed_multiplier": 1.25,
   "grace_ball_multiplier": 0.75,
   "color_change_pause_ms": 80,
-  "theme_color": "linear-gradient(135deg, #FF7518, #8B008B, #1a1a1a)"
+  "theme_color": "linear-gradient(135deg, #B7410E, #D2691E, #8B5A2B)"
 }
